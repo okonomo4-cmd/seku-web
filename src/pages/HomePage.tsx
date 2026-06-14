@@ -73,7 +73,7 @@ export function HomePage() {
             <Sparkles className="size-3.5" />
             Онлайн-сека
           </div>
-          <h1 className="font-heading text-2xl font-semibold tracking-tight sm:text-3xl">
+          <h1 className="font-heading text-2xl font-bold tracking-tight sm:text-3xl">
             Привет, {mockUser.displayName}
           </h1>
           <p className="text-muted-foreground max-w-md text-sm">
@@ -82,9 +82,9 @@ export function HomePage() {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 sm:justify-end">
-          <div className="bg-card rounded-xl px-4 py-3 ring-1 ring-border">
+          <div className="glass-panel-glow rounded-2xl px-4 py-3">
             <p className="text-muted-foreground text-xs">Доступно</p>
-            <p className="font-heading text-lg font-semibold tabular-nums">
+            <p className="font-heading text-gradient-gold text-lg font-bold tabular-nums">
               {formatMoney(availableBalance, currency)}
             </p>
             <p className="text-muted-foreground mt-1 text-[11px]">
@@ -122,7 +122,7 @@ export function HomePage() {
               key={b.id}
               to={b.href}
               className={cn(
-                "from-primary/20 ring-border/60 hover:ring-primary/40 relative flex min-h-[112px] w-[min(85vw,280px)] shrink-0 snap-start flex-col justify-end rounded-xl bg-gradient-to-br p-4 text-white shadow-sm ring-1 transition-all md:min-h-[120px] md:w-auto md:snap-none",
+                "banner-shine relative flex min-h-[112px] w-[min(85vw,280px)] shrink-0 snap-start flex-col justify-end rounded-2xl bg-gradient-to-br p-4 text-white shadow-lg ring-1 ring-white/15 transition-all hover:scale-[1.02] hover:ring-white/30 md:min-h-[120px] md:w-auto md:snap-none",
                 b.gradientClass
               )}
             >
@@ -134,7 +134,7 @@ export function HomePage() {
                   {b.badge}
                 </Badge>
               )}
-              <p className="font-heading text-sm leading-snug font-semibold drop-shadow-sm">
+              <p className="font-heading text-sm leading-snug font-bold drop-shadow-md">
                 {b.title}
               </p>
               <p className="mt-1 text-xs leading-relaxed text-white/85 drop-shadow-sm">
@@ -294,7 +294,7 @@ export function HomePage() {
 
       <Separator />
 
-      <Card className="bg-muted/30">
+      <Card className="glass-panel border-neon/20">
         <CardHeader className="flex flex-row items-start gap-3 space-y-0 pb-2">
           <ShieldAlert className="text-muted-foreground mt-0.5 size-4 shrink-0" />
           <div className="space-y-1">

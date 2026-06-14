@@ -44,14 +44,11 @@ export function StorePage() {
               </CardContent>
               <CardFooter className="justify-center pt-0">
                 {item.isSelectable ? (
-                  <Button
-                    size="sm"
-                    className="w-full bg-cyan-600 text-white hover:bg-cyan-700"
-                  >
+                  <Button size="sm" variant="action" className="w-full">
                     Выбрать
                   </Button>
                 ) : (
-                  <Button size="sm" className="w-full bg-emerald-600 hover:bg-emerald-700">
+                  <Button size="sm" variant="default" className="w-full">
                     Купить
                   </Button>
                 )}
@@ -82,14 +79,11 @@ export function StorePage() {
               </CardContent>
               <CardFooter className="justify-center pt-0">
                 {item.isSelectable ? (
-                  <Button
-                    size="sm"
-                    className="w-full bg-cyan-600 text-white hover:bg-cyan-700"
-                  >
+                  <Button size="sm" variant="action" className="w-full">
                     Выбрать
                   </Button>
                 ) : (
-                  <Button size="sm" className="w-full bg-emerald-600 hover:bg-emerald-700">
+                  <Button size="sm" variant="default" className="w-full">
                     Купить
                   </Button>
                 )}

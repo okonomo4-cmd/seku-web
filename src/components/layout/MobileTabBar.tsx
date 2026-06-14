@@ -21,7 +21,7 @@ export function MobileTabBar() {
 
   return (
     <nav
-      className="safe-area-pb bg-card/95 supports-[backdrop-filter]:backdrop-blur-md fixed right-0 bottom-0 left-0 z-50 border-t border-border md:hidden"
+      className="safe-area-pb glass-panel fixed right-0 bottom-0 left-0 z-50 border-t border-white/8 md:hidden"
       aria-label="Основная навигация"
     >
       <div className="mx-auto flex max-w-lg justify-around px-1 pt-2 pb-2">
@@ -35,9 +35,9 @@ export function MobileTabBar() {
               key={to}
               to={to}
               className={cn(
-                "flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-lg py-1 text-[10px] font-medium",
+                "flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-xl py-1 text-[10px] font-semibold transition-colors",
                 active
-                  ? "text-primary"
+                  ? "text-primary drop-shadow-[0_0_8px_oklch(0.78_0.22_145/50%)]"
                   : "text-muted-foreground hover:text-foreground"
               )}
             >

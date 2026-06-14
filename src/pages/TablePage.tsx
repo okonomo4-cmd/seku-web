@@ -77,13 +77,15 @@ export function TablePage() {
         <div className="flex flex-wrap gap-2">
           <Button
             size="sm"
-            className="h-8 flex-1 bg-orange-500 text-white hover:bg-orange-600 sm:flex-none"
+            variant="hot"
+            className="h-8 flex-1 sm:flex-none"
           >
             Жалоба
           </Button>
           <Button
             size="sm"
-            className="h-8 flex-1 bg-emerald-600 text-white hover:bg-emerald-700 sm:flex-none"
+            variant="default"
+            className="h-8 flex-1 sm:flex-none"
           >
             Поддержка
           </Button>
@@ -104,12 +106,12 @@ export function TablePage() {
           <div
             className={cn(
               "absolute inset-0 rounded-full ring-[6px] ring-[#4a3020] ring-inset",
-              "bg-[radial-gradient(ellipse_at_center,oklch(0.42_0.12_145)_0%,oklch(0.28_0.08_150)_45%,oklch(0.22_0.06_155)_100%)]",
-              "shadow-[inset_0_0_60px_oklch(0.15_0.05_150)]"
+              "bg-[radial-gradient(ellipse_at_center,oklch(0.48_0.14_145)_0%,oklch(0.32_0.1_150)_45%,oklch(0.24_0.07_155)_100%)]",
+              "shadow-[inset_0_0_60px_oklch(0.15_0.05_150),0_0_40px_oklch(0.78_0.22_145/15%)]"
             )}
           >
             <div className="absolute inset-[18%] flex flex-col items-center justify-center gap-1">
-              <div className="flex items-center gap-1 text-amber-300">
+              <div className="flex items-center gap-1 text-gold drop-shadow-[0_0_8px_oklch(0.84_0.17_85/50%)]">
                 <span className="text-sm">●</span>
                 <span className="font-heading text-base font-bold tabular-nums">
                   {formatMoney(mockPot, mockUser.currency)}
@@ -135,9 +137,9 @@ export function TablePage() {
                   "flex size-11 items-center justify-center rounded-full text-lg ring-2",
                   seat
                     ? seat.isYou
-                      ? "bg-primary/25 ring-primary"
-                      : "bg-card ring-border"
-                    : "bg-muted/80 text-muted-foreground ring-border"
+                      ? "bg-primary/30 ring-primary glow-primary"
+                      : "glass-panel ring-white/15"
+                    : "bg-muted/60 text-muted-foreground ring-white/10"
                 )}
               >
                 {seat ? (seat.isYou ? "Вы" : seat.nickname.slice(0, 2)) : "—"}
@@ -155,7 +157,7 @@ export function TablePage() {
         </div>
 
         <div className="mt-4 flex justify-center">
-          <span className="bg-card rounded-md px-3 py-1 text-xs font-medium ring-1 ring-border">
+          <span className="glass-panel rounded-lg px-3 py-1 text-xs font-semibold">
             Раунд 1
           </span>
         </div>
@@ -169,7 +171,7 @@ export function TablePage() {
               {mockYourCards.map((c) => (
                 <div
                   key={c}
-                  className="bg-card flex h-12 min-w-10 items-center justify-center rounded-lg text-sm font-semibold ring-1 ring-border"
+                  className="glass-panel flex h-12 min-w-10 items-center justify-center rounded-lg text-sm font-bold ring-1 ring-white/15"
                 >
                   {c}
                 </div>
@@ -207,7 +209,7 @@ export function TablePage() {
           </p>
         </div>
 
-        <Card className="mt-4 border-border/60 bg-card/80">
+        <Card className="mt-4 glass-panel">
           <CardHeader className="py-3">
             <CardTitle className="text-sm">Ход раздачи</CardTitle>
             <CardDescription className="text-xs">Последние действия</CardDescription>
@@ -229,7 +231,7 @@ export function TablePage() {
         </Card>
       </div>
 
-      <div className="bg-card border-t border-border p-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
+      <div className="glass-panel border-t border-white/8 p-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
         <div className="mx-auto flex max-w-lg items-center gap-2">
           <Button type="button" variant="ghost" size="icon-sm" aria-label="Звук">
             <Volume2 className="size-4" />
@@ -240,7 +242,8 @@ export function TablePage() {
           />
           <Button
             size="icon-sm"
-            className="shrink-0 bg-blue-600 text-white hover:bg-blue-700"
+            variant="action"
+            className="shrink-0"
             aria-label="Отправить"
           >
             <Send className="size-4" />

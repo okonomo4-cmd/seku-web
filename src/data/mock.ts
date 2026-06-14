@@ -196,7 +196,7 @@ export const mockHomeBanners: MockHomeBanner[] = [
     subtitle: "Сегодня на столах Low и Mid — половина комиссии платформы.",
     href: "/lobby",
     gradientClass:
-      "from-emerald-500/90 via-emerald-600/80 to-teal-900/90",
+      "from-lime-400/90 via-emerald-500/85 to-emerald-950/95 shadow-[0_0_30px_oklch(0.78_0.22_145/25%)]",
   },
   {
     id: "b-2",
@@ -204,14 +204,16 @@ export const mockHomeBanners: MockHomeBanner[] = [
     title: "Субботний стол · призовой фонд",
     subtitle: "Регистрация в лобби открыта, старт в субботу в 20:00.",
     href: "/lobby",
-    gradientClass: "from-violet-500/85 via-purple-700/80 to-slate-900/90",
+    gradientClass:
+      "from-fuchsia-500/90 via-purple-600/85 to-violet-950/95 shadow-[0_0_30px_oklch(0.72_0.24_330/25%)]",
   },
   {
     id: "b-3",
     title: "Ответственная игра",
     subtitle: "Лимиты депозита, самоисключение и пауза — в профиле и кошельке.",
     href: "/wallet",
-    gradientClass: "from-sky-500/80 via-blue-800/75 to-slate-950/90",
+    gradientClass:
+      "from-sky-400/85 via-blue-600/80 to-indigo-950/95 shadow-[0_0_30px_oklch(0.68_0.17_240/20%)]",
   },
 ];
 

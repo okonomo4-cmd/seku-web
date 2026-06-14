@@ -76,10 +76,10 @@ export function LobbyPage() {
         <Button variant="secondary" className="h-9 text-xs sm:text-sm">
           Поддержка
         </Button>
-        <Button className="h-9 bg-orange-500 text-white hover:bg-orange-600 text-xs sm:text-sm">
+        <Button variant="hot" className="h-9 text-xs sm:text-sm">
           Партнёрство
         </Button>
-        <Button className="h-9 bg-emerald-600 text-white hover:bg-emerald-700 text-xs sm:text-sm">
+        <Button variant="default" className="h-9 text-xs sm:text-sm">
           Новая комната
         </Button>
       </div>
@@ -101,7 +101,7 @@ export function LobbyPage() {
             type="button"
             onClick={() => openBuyIn(table)}
             className={cn(
-              "relative w-full overflow-hidden rounded-xl bg-card p-4 text-left ring-1 ring-border transition-colors hover:bg-accent/20"
+              "glass-panel relative w-full overflow-hidden rounded-2xl p-4 text-left transition-all hover:ring-neon/30 hover:shadow-[0_0_20px_oklch(0.72_0.24_330/15%)]"
             )}
           >
             <div
@@ -120,7 +120,7 @@ export function LobbyPage() {
                 <p className="text-muted-foreground text-[10px] uppercase sm:text-xs">
                   Ставка (ante)
                 </p>
-                <p className="text-xl font-bold tracking-tight text-orange-400 tabular-nums">
+                <p className="text-xl font-bold tracking-tight text-gold tabular-nums">
                   {formatMoney(table.ante, mockUser.currency)}
                 </p>
               </div>

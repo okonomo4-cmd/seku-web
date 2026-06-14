@@ -26,19 +26,13 @@ export function ProfilePage() {
       <div className="relative grid grid-cols-2 gap-2">
         <Link
           to="/wallet"
-          className={cn(
-            buttonVariants({ size: "lg" }),
-            "h-11 bg-blue-600 text-white hover:bg-blue-700"
-          )}
+          className={cn(buttonVariants({ size: "lg", variant: "action" }), "h-11")}
         >
           Пополнение
         </Link>
         <Link
           to="/wallet"
-          className={cn(
-            buttonVariants({ size: "lg" }),
-            "h-11 bg-emerald-600 text-white hover:bg-emerald-700"
-          )}
+          className={cn(buttonVariants({ size: "lg", variant: "default" }), "h-11")}
         >
           Вывод
         </Link>
@@ -75,7 +69,7 @@ export function ProfilePage() {
         <Button variant="destructive" className="w-full">
           Выйти
         </Button>
-        <Button className="w-full bg-emerald-600 hover:bg-emerald-700">
+        <Button variant="default" className="w-full">
           Поддержка
         </Button>
       </div>

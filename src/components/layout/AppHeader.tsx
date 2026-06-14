@@ -15,11 +15,11 @@ export function AppHeader() {
   const location = useLocation();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/80 bg-card/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-white/8 glass-panel">
       <div className="mx-auto flex h-12 max-w-5xl items-center gap-3 px-4">
         <Link
           to="/"
-          className="font-heading shrink-0 text-sm font-semibold tracking-tight text-foreground"
+          className="font-heading shrink-0 text-sm font-bold tracking-tight text-gradient-neon"
         >
           Сека
         </Link>
@@ -52,18 +52,15 @@ export function AppHeader() {
         </nav>
 
         <div className="ml-auto flex items-center gap-2">
-          <div className="text-foreground flex items-center gap-1.5 rounded-full bg-muted px-2.5 py-1 text-xs font-medium tabular-nums ring-1 ring-border">
-            <span className="text-amber-400" aria-hidden>
+          <div className="text-foreground flex items-center gap-1.5 rounded-full bg-muted/60 px-2.5 py-1 text-xs font-semibold tabular-nums ring-1 ring-gold/30 glow-gold">
+            <span className="text-gold" aria-hidden>
               ●
             </span>
             {formatMoney(mockUser.availableBalance, mockUser.currency)}
           </div>
           <Link
             to="/wallet"
-            className={cn(
-              buttonVariants({ size: "icon-sm" }),
-              "bg-emerald-600 text-white hover:bg-emerald-700"
-            )}
+            className={cn(buttonVariants({ size: "icon-sm", variant: "default" }))}
             title="Пополнить"
             aria-label="Пополнить"
           >

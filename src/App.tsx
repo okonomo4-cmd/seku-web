@@ -17,7 +17,7 @@ export default function App() {
   const showTabBar = !isTable;
 
   return (
-    <div className="dark min-h-dvh bg-background text-foreground">
+    <div className="dark bg-igaming min-h-dvh text-foreground">
       {!isTable && <AppHeader />}
       <main
         className={cn(

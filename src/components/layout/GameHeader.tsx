@@ -22,7 +22,7 @@ export function GameHeader({
   return (
     <div
       className={cn(
-        "flex items-center justify-between gap-2 border-b border-border bg-background/90 px-2 py-2",
+        "flex items-center justify-between gap-2 border-b border-white/8 glass-panel px-2 py-2",
         className
       )}
     >
@@ -45,16 +45,13 @@ export function GameHeader({
         ) : null}
       </div>
       <div className="flex shrink-0 items-center gap-2">
-        <div className="bg-muted text-foreground flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium tabular-nums ring-1 ring-border">
-          <span className="text-amber-400">●</span>
+        <div className="text-foreground flex items-center gap-1.5 rounded-full bg-muted/60 px-3 py-1 text-xs font-semibold tabular-nums ring-1 ring-gold/30">
+          <span className="text-gold">●</span>
           {formatMoney(mockUser.availableBalance, mockUser.currency)}
         </div>
         <Link
           to="/wallet"
-          className={cn(
-            buttonVariants({ size: "icon-sm" }),
-            "bg-emerald-600 text-white hover:bg-emerald-700"
-          )}
+          className={cn(buttonVariants({ size: "icon-sm", variant: "default" }))}
           aria-label="Пополнить"
         >
           <Plus className="size-4" />
